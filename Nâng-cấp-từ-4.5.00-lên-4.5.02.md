@@ -1,0 +1,2 @@
+- Thay element [name=submit] thành [name=btnsubmit]
+- Chỉnh UI video dạng danh sách (ngoài site)
